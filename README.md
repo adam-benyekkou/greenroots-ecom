@@ -1,5 +1,7 @@
 # GreenRoots
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 GreenRoots is a premium, high-fidelity e-commerce platform dedicated to global reforestation. Our mission is to connect individuals and organizations with impactful tree-planting projects worldwide, making it easy to foster biodiversity and fight climate change—one tree at a time.
 
 ## 🌿 About the Project
